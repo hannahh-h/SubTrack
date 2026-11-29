@@ -1,6 +1,6 @@
 ## 🌐 Live Demo
 
-🚀 [Try SubTrack](YOUR_STREAMLIT_LINK)
+🚀 [Try SubTrack](https://subtrack-fintech.streamlit.app)
 
 💻 [View Source Code](https://github.com/hannahh-h/SubTrack)
 
