@@ -1,0 +1,26 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Bank statements and transaction data
+*.csv
+
+# macOS files
+.DS_Store
+
+# Backup files
+app_backup.py
